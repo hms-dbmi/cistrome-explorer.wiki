@@ -1,6 +1,6 @@
 This wiki page contains information about the technical aspects of Toolkit for Cistrom Data Browser (hereafter, _Toolkit_,  http://dbtoolkit.cistrome.org/), such as API endpoints and file types.
 
-This Toolkit seems to deal with identical data compared with [Cistrome Data Browser](https://github.com/hms-dbmi/cistrome-higlass-wrapper/wiki/Cistrome-DB-Data), but their data seems to be grouped by different attributes. Because of this, we may want to use Toolkit as well in our Wrapper.
+This Toolkit seems to deal with identical data compared with [Cistrome Data Browser](https://github.com/hms-dbmi/cistrome-higlass-wrapper/wiki/Cistrome-DB-Data), but their data seems to be grouped by different attributes. Because of this, we may want to use Toolkit API as well in our Wrapper.
 
 In Cistrome Data Browser, we can query for a certain 'transcription factors (TF)' to find samples that used the TF as a main experimental condition (**TF => Samples**). On the other hand, in Toolkit, we can query for a certain gene (or a genome interval) to find TFs (and related samples) that are known to affect the gene(s) (**Gene(s) => TFs/Samples**).
 
