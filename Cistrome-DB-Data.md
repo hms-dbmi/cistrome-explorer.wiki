@@ -64,7 +64,7 @@ Each sample from the Cistrome DB is associated with a unique ID. For example, th
 http://dc2.cistrome.org/api/datahub/{cid}
 ```
 
-where `{cid}` is replaced by the sample ID.
+where `{cid}` is replaced by the sample ID (i.e., "id").
 
 For example, `http://dc2.cistrome.org/api/datahub/387` returns
 
