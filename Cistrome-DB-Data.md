@@ -177,4 +177,6 @@ We need to determine how computationally intensive it is to convert bigWig files
 Questions:
 - is it possible to aggregate and convert all (2823) cistrome DB bigWig files to a single .multivec file?
    - how about grouping them by some metadata variable, e.g. cell type or species or factor, first?
+       - (it looks like there are currently 1523 human and 1301 mouse samples)
+   - we know that aggregating at least 228 samples is feasible, as that is the number of samples present in the [cistrome-higlass-demo](https://hms-dbmi.github.io/cistrome-higlass-demo/) multivec file. 
 - is it possible to convert some limited number of bigWig files to multivec "on-the-fly"? For example, how long does it take to aggregate and convert the files for 10 samples?
