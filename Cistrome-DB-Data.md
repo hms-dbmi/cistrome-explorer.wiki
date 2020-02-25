@@ -1,4 +1,4 @@
-This wiki page contains information about the technical aspects of the Cistrome Data Browser (Cistrome DB), such as API endpoints and file types.
+This wiki page contains information about the technical aspects of the Cistrome Data Browser (Cistrome DB), such as API endpoints and file types. Fixes [#101](https://github.com/hms-dbmi/cistrome-higlass-wrapper/issues/101).
 
 For now the information has mostly been gathered by reverse-engineering the cistrome db website, so some of the information may not be accurate.
 
@@ -180,3 +180,4 @@ Questions:
        - (it looks like there are currently 1523 human and 1301 mouse samples)
    - we know that aggregating at least 228 samples is feasible, as that is the number of samples present in the [cistrome-higlass-demo](https://hms-dbmi.github.io/cistrome-higlass-demo/) multivec file. 
 - is it possible to convert some limited number of bigWig files to multivec "on-the-fly"? For example, how long does it take to aggregate and convert the files for 10 samples?
+   - if a separate higlass server instance for this cistrome use case is required, who is responsible for managing the instance?
