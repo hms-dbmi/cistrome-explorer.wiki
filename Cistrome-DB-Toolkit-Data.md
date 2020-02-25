@@ -2,7 +2,7 @@ This wiki page contains information about the technical aspects of Toolkit for C
 
 This Toolkit seems to deal with identical data compared with [Cistrome Data Browser](https://github.com/hms-dbmi/cistrome-higlass-wrapper/wiki/Cistrome-DB-Data), but their data seems to be grouped by different attributes. Because of this, we may want to use Toolkit API as well in our Wrapper.
 
-In Cistrome Data Browser, we can query using a certain 'transcription factors (TF)' to find samples that used the TF as a main experimental condition (**TF => Samples**). On the other hand, in Toolkit, we can query using a certain gene (or a genome interval) to find TFs (and related samples) that are known to target the gene(s) (**Gene(s) => TFs/Samples**).
+In Cistrome Data Browser, we can query using a certain 'transcription factors (TF)' to find samples that used the TF as a main experimental condition (**TF => Samples**). On the other hand, in Toolkit, we can query using a certain gene (or a genome interval) to find TFs (and related samples) that are known to target the gene(s) (**Target Gene(s) => TFs/Samples**).
 
 One challenge is that, unlike Cistrome Data Browser, this site seems to show Citrome data directly in HTML files, without explicitly requesting for JSON format data.
 
