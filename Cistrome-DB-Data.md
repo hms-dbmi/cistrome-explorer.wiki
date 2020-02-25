@@ -181,4 +181,5 @@ Questions:
        - (it looks like there are currently 1523 human and 1301 mouse samples)
    - we know that aggregating at least 228 samples is feasible, as that is the number of samples present in the [cistrome-higlass-demo](https://hms-dbmi.github.io/cistrome-higlass-demo/) multivec file. 
 - is it possible to convert some limited number of bigWig files to multivec "on-the-fly"? For example, how long does it take to aggregate and convert the files for 10 samples?
+   - note that the hierarchical clustering step would also need to be run on the selected samples as well, to generate the hierarchical clustering metadata.
    - if a separate higlass server instance for this cistrome use case is required, who is responsible for managing the instance?
