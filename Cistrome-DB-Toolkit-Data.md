@@ -4,7 +4,7 @@ This Toolkit seems to deal with identical data compared with [Cistrome Data Brow
 
 In Cistrome Data Browser, we can query using a certain 'transcription factors (TF)' to find samples that used the TF as a main experimental condition (**TF => Samples**). On the other hand, in Toolkit, we can query using a certain gene (or a genome interval) to find TFs (and related samples) that are known to target the gene(s) (**Gene(s) => TFs/Samples**).
 
-One challenge is that, unlike Cistrome Data Browser, this site seems to show Citrome data directly in HTML files, without requesting for JSON format data.
+One challenge is that, unlike Cistrome Data Browser, this site seems to show Citrome data directly in HTML files, without explicitly requesting for JSON format data.
 
 ### List of Samples by Gene
 The following URL query for samples by a gene name, i.e., GAPDH.
