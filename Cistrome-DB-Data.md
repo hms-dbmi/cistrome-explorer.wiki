@@ -2,7 +2,56 @@ This wiki page contains information about the technical aspects of the Cistrome 
 
 For now the information has mostly been gathered by reverse-engineering the cistrome db website, so some of the information may not be accurate.
 
-### Sample Data
+### List of Samples
+
+The following API call returns metadata about many samples. This metadata is used to fill the main table on the cistrome DB home page http://cistrome.org/db/#/
+
+```
+http://dc2.cistrome.org/api/main_filter_ng?allqc=false&cellinfos=all&completed=false&curated=false&factors=all&keyword=&page=1&peakqc=false&run=false&species=all
+```
+
+This URL returns data in the following JSON format
+
+```json
+{
+  "datasets": [
+    {
+      "id": 1,
+      "factor__name": "BTAF1",
+      "species__name": "Homo sapiens",
+      "tissue_type__name": "Cervix",
+      "cell_line__name": "HeLa",
+      "strain__name": null,
+      "cell_pop__name": null,
+      "cell_type__name": "Epithelium",
+      "qc_judge": {},
+      "biological_source": "HeLa;Epithelium;Cervix",
+      "paper__reference": "Johannes F. et al, ...",
+      "paper__pub_summary": "Johannes F. et al, Bioinformatics 2010",
+      "status": "completed"
+    },
+    ...
+  ],
+  "cellinfos": [
+    [ "ct", "1-cell-pronuclei" ],
+    [ "cl", "1015c" ],
+    ...
+  ],
+  "factors": [
+    "AATF",
+    "ABCC9",
+    ...
+  ],
+  "species": [
+    "Homo sapiens",
+    "Mus musculus"
+  ],
+  "num_pages": 2823,
+  "request_page": 1
+}
+```
+
+### Individual Sample Data
 
 Each sample from the Cistrome DB is associated with a unique ID. For example, these IDs can be obtained by clicking a sample in the main table on the home page http://cistrome.org/db/#/ and then viewing the URL for the "Wash U Browser" button. The end of the Wash U URL contains the following Cistrome URL:
 ```
@@ -30,7 +79,7 @@ For example, `http://dc2.cistrome.org/api/datahub/387` returns
 
 The `"url"` value is for the associated bigWig file.
 
-### Sample Metadata
+### Individual Sample Metadata
 
 By checking the network requests when selecting a sample on the Cistrome DB main table, we see a request for the following "inspector" URL, which returns JSON with metadata about the selected sample.
 
