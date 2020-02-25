@@ -19,7 +19,7 @@ This URL returns HTML file of the whole result page, and we can get table data i
 <div class="container" id="resultPanel" v-if="loadData({...}) ...></div>
 ```
 ### Individual Sample Metadata
-The URL to query for metadata of each sample is identical as in Cistrome Data Browser.
+The URL to query for metadata of each sample in Inspector View is identical as in Cistrome Data Browser.
 ```
 http://dc2.cistrome.org/api/inspector?id={cid}
 ```
