@@ -165,6 +165,7 @@ For example, `http://dc2.cistrome.org/api/inspector?id=387` returns
 ### bigWig File Format
 
 bigWig (typically files with the `.bw` extension) is a binary file format for [WIG](http://genome.ucsc.edu/goldenPath/help/wiggle.html) files.
+- `.bw` files can be opened using [bwtool](https://github.com/CRG-Barcelona/bwtool).
 
 HiGlass can ingest individual bigWig files, as described in the docs here: https://docs.higlass.io/data_preparation.html#bigwig-files
 
