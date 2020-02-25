@@ -173,3 +173,8 @@ However, for our needs, we want each bigWig file to be a row of a multivec file,
 ### TODO
 
 We need to determine how computationally intensive it is to convert bigWig files to multivec files, both in terms of execution time and disk space.
+
+Questions:
+- is it possible to aggregate and convert all (2823) cistrome DB bigWig files to a single .multivec file?
+   - how about grouping them by some metadata variable, e.g. cell type or species or factor, first?
+- is it possible to convert some limited number of bigWig files to multivec "on-the-fly"? For example, how long does it take to aggregate and convert the files for 10 samples?
