@@ -32,4 +32,4 @@ API for finding bigwig files is the following:
 http://dbtoolkit.cistrome.org/api_bigwig?sid={$DCid}
 ```
 
-where `$DCid` can be found from the reulst of the first API response.
+where `$DCid` can be found from the result of the first API response.
