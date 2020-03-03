@@ -63,7 +63,7 @@ Example:
 ```
 http://dc2.cistrome.org/api/main_filter_ng?allqc=true&cellinfos=all&completed=false&curated=false&factors=H3K27ac&keyword=h3k27ac&page=1&peakqc=false&run=false&species=Homo+sapiens
 ```
-where {allqc} is searching for samples passing all quality control.
+where `allqc` is searching for samples passing all quality control.
 
 ### Individual Sample Data
 
