@@ -179,7 +179,7 @@ HiGlass can ingest individual bigWig files, as described in the docs here: https
 
 However, for our needs, we want each bigWig file to be a row of a multivec file, and we also want the sample metadata to be stored in the multivec file.
 
-FOr debugging purpose, we can visualize and see the BigWig files directly in the WashU browser (http://epigenomegateway.wustl.edu/browser/) using Local Tracks.
+For debugging purposes, we can visualize and see the BigWig files directly in the WashU browser (http://epigenomegateway.wustl.edu/browser/) using Local Tracks.
 
 ### TODO
 
