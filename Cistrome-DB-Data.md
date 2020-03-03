@@ -57,6 +57,14 @@ For subsequent pages, change the `page=1` parameter. For example, for page 2:
 http://dc2.cistrome.org/api/main_filter_ng?allqc=false&cellinfos=all&completed=false&curated=false&factors=all&keyword=&page=2&peakqc=false&run=false&species=all
 ```
 
+### List of Samples with Filter
+
+Example:
+```
+http://dc2.cistrome.org/api/main_filter_ng?allqc=true&cellinfos=all&completed=false&curated=false&factors=H3K27ac&keyword=h3k27ac&page=1&peakqc=false&run=false&species=Homo+sapiens
+```
+where {allqc} is searching for samples passing all quality control.
+
 ### Individual Sample Data
 
 Each sample from the Cistrome DB is associated with a unique ID. For example, these IDs can be obtained by clicking a sample in the main table on the home page http://cistrome.org/db/#/ and then viewing the URL for the "Wash U Browser" button. The end of the Wash U URL contains the following Cistrome URL:
